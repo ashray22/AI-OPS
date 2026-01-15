@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / Python / etc.
+*.log
+*.env
+
+# Docker
+postgres_data/
+*.pyc
+__pycache__/
+
+# VS Code settings
+.vscode/
