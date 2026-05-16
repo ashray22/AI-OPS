@@ -9,4 +9,3 @@ ON metrics(project_id, timestamp DESC);
 -- Anomalies table: project + detected_at
 CREATE INDEX idx_anomalies_project_time
 ON anomalies(project_id, detected_at DESC);
-s
